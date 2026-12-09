@@ -11,12 +11,5 @@
       "datasourceTemplate": "github-releases",
       "versioningTemplate": "semver"
     }
-  ],
-  "baseBranchPatterns": ["latest"],
-  "packageRules": [
-    {
-      "matchPackageNames": ["casey/just"],
-      "matchBaseBranches": ["latest"]
-    }
   ]
 }
